@@ -1,0 +1,698 @@
+<!doctype html>
+<html lang="ko" data-wide>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>SUJAYA 기저귀 백팩 · 2차 샘플 프리뷰</title>
+<meta name="description" content="엄마의 나다움을 지키는 데일리 기저귀 백팩 SUJAYA 2차 샘플 프리뷰. 겉모습부터 내부 수납, 등판 설계, 보냉백 옵션까지 디테일 15컷과 함께 살펴보세요.">
+<meta name="theme-color" content="#FAF8F5">
+<meta name="color-scheme" content="light">
+<script>document.documentElement.classList.add('js');</script>
+<style>
+/*
+  [이 페이지가 될 수 있는 것 세 가지 — 서로 재질도 색도 다르게]
+  1. 패션 브랜드의 종이 룩북: 매트한 아이보리 몽블랑지 위에 사진 한 장을 꽉 채우고,
+     컷마다 얇은 선과 번호, 짧은 캡션이 붙은 인쇄 화보집.
+  2. 버건디 새틴 안감: 검정 나일론 사이로 비치는 와인빛 천을 활짝 펼친 화면.
+  3. 옷장 서랍 위 케어 라벨: 흰 태그에 검은 활자로 스펙과 관리법이 적힌 택.
+
+  [고른 것] 1번, 패션 브랜드의 종이 룩북.
+  요청의 톤(모던하고 힘 뺀 뉴트럴·에디토리얼 룩북)에 가장 맞고, 사진 15장이 전부
+  아이보리 배경 위 제품 컷이라 사진을 여백 없이 꽉 채우는 인쇄 화보집처럼 놓았을 때
+  제일 자연스럽다. 버건디(#6B1D2F)는 번호와 마지막 설문 블록에만 소량 쓴다.
+
+  [바탕색] 따뜻한 오프화이트 종이 #FAF8F5. 활자는 딥 차콜 #18181B, 본문은 #4B4B52.
+  [놓는 법] 모바일에서는 설명(번호·제목·캡션) 다음에 사진이 화면 폭 그대로 이어지고,
+  넓은 화면에서는 좌우 두 칸의 화보 펼침면처럼 사진과 설명이 번갈아 마주 본다.
+  꾸밈은 얇은 헤어라인 선과 번호, 넉넉한 여백만 둔다.
+*/
+
+:root{
+  --paper:#FAF8F5;
+  --ink:#18181B;
+  --body:#4B4B52;
+  --muted:#6B6B72;
+  --line:#E4DDD2;
+  --wine:#6B1D2F;
+  --wine-deep:#571524;
+  --maxw:1120px;
+}
+
+*,*::before,*::after{box-sizing:border-box}
+
+html{
+  -webkit-text-size-adjust:100%;
+  scroll-behavior:smooth;
+  background:var(--paper);
+  color-scheme:light;
+}
+
+body{
+  margin:0;
+  background:var(--paper);
+  color:var(--ink);
+  font-family:Pretendard,-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR",sans-serif;
+  font-size:16px;
+  line-height:1.7;
+  font-weight:400;
+  -webkit-font-smoothing:antialiased;
+  text-rendering:optimizeLegibility;
+  word-break:keep-all;
+  overflow-wrap:break-word;
+}
+
+a{color:inherit}
+img{max-width:100%}
+
+a:focus-visible{
+  outline:2px solid var(--wine);
+  outline-offset:4px;
+  border-radius:6px;
+}
+
+/* ── 상단 바 & 읽기 진행선 ─────────────────────────── */
+.topbar{
+  position:fixed;
+  top:0; left:0; right:0;
+  z-index:50;
+  padding-top:env(safe-area-inset-top);
+  background:rgba(250,248,245,.86);
+  -webkit-backdrop-filter:blur(14px);
+  backdrop-filter:blur(14px);
+  transition:box-shadow .3s ease;
+}
+.topbar.scrolled{box-shadow:0 1px 0 var(--line)}
+.topbar-inner{
+  max-width:var(--maxw);
+  margin:0 auto;
+  padding:0 22px;
+  height:52px;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+}
+.topbar .word{
+  font-size:13px;
+  font-weight:700;
+  letter-spacing:.32em;
+  margin-right:-.32em;
+}
+.topbar .tag{
+  font-size:11.5px;
+  letter-spacing:.04em;
+  color:var(--muted);
+}
+.progress{
+  position:absolute;
+  left:0; bottom:0;
+  height:2px;
+  width:0%;
+  background:var(--wine);
+  transition:width .12s linear;
+}
+
+/* ── 히어로 (표지) ─────────────────────────────────── */
+.hero{
+  position:relative;
+  min-height:100vh;
+  min-height:100svh;
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  justify-content:center;
+  text-align:center;
+  padding:calc(env(safe-area-inset-top) + 92px) 24px calc(env(safe-area-inset-bottom) + 112px);
+}
+.hero-inner{
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+}
+.brand{
+  margin:0;
+  font-size:clamp(46px, 14.5vw, 104px);
+  font-weight:600;
+  letter-spacing:.3em;
+  margin-right:-.3em;
+  line-height:1;
+  color:var(--ink);
+}
+.hero-rule{
+  width:1px;
+  height:46px;
+  margin:30px 0 28px;
+  background:linear-gradient(var(--wine), rgba(107,29,47,.15));
+}
+.hero-sub{
+  margin:0;
+  font-size:clamp(15.5px, 4.3vw, 19px);
+  font-weight:500;
+  line-height:1.65;
+  letter-spacing:-.01em;
+  color:var(--ink);
+}
+.hero-sub .preview{
+  display:block;
+  margin-top:8px;
+  font-size:12.5px;
+  font-weight:600;
+  letter-spacing:.08em;
+  color:var(--wine);
+}
+.badges{
+  list-style:none;
+  margin:32px 0 0;
+  padding:0;
+  display:flex;
+  flex-wrap:wrap;
+  justify-content:center;
+  gap:8px;
+  max-width:460px;
+}
+.badges li{
+  font-size:12.5px;
+  font-weight:500;
+  letter-spacing:.01em;
+  color:#2B2B30;
+  padding:8px 15px;
+  border:1px solid #DAD2C5;
+  border-radius:999px;
+  line-height:1.4;
+  white-space:nowrap;
+}
+.hero-note{
+  max-width:460px;
+  margin:20px 0 0;
+  padding:13px 18px;
+  text-align:left;
+  background:#F3EFE7;
+  border:1px solid var(--line);
+  border-radius:14px;
+  font-size:13px;
+  line-height:1.7;
+  letter-spacing:-.005em;
+  color:var(--body);
+}
+.hero-note .label{
+  font-weight:700;
+  color:var(--wine);
+  letter-spacing:.02em;
+}
+.cue{
+  position:absolute;
+  left:50%;
+  bottom:calc(env(safe-area-inset-bottom) + 26px);
+  transform:translateX(-50%);
+  display:inline-flex;
+  flex-direction:column;
+  align-items:center;
+  gap:10px;
+  text-decoration:none;
+  font-size:12px;
+  letter-spacing:.06em;
+  color:var(--muted);
+  -webkit-tap-highlight-color:transparent;
+}
+.cue-line{
+  width:1px;
+  height:34px;
+  background:var(--line);
+  position:relative;
+  overflow:hidden;
+}
+.cue-line::after{
+  content:"";
+  position:absolute;
+  left:0; top:-100%;
+  width:100%;
+  height:100%;
+  background:var(--wine);
+  animation:cueDrop 2.2s cubic-bezier(.6,.05,.3,.95) infinite;
+}
+@keyframes cueDrop{
+  0%{transform:translateY(0)}
+  70%,100%{transform:translateY(200%)}
+}
+
+/* ── 디테일 컷 15장 ────────────────────────────────── */
+main{display:block}
+
+.detail{
+  padding:60px 0 0;
+  scroll-margin-top:calc(env(safe-area-inset-top) + 58px);
+}
+.copy{
+  max-width:600px;
+  margin:0 auto;
+  padding:0 24px 26px;
+}
+.meta{
+  display:flex;
+  align-items:center;
+  gap:16px;
+  margin-bottom:18px;
+}
+.num{
+  font-size:12px;
+  font-weight:700;
+  letter-spacing:.2em;
+  color:var(--wine);
+  font-variant-numeric:tabular-nums;
+}
+.rule{
+  flex:1;
+  height:1px;
+  background:var(--line);
+}
+.copy h2{
+  margin:0 0 14px;
+  font-size:clamp(23px, 6.4vw, 32px);
+  font-weight:700;
+  line-height:1.34;
+  letter-spacing:-.025em;
+  color:var(--ink);
+}
+.copy h2 .aside{
+  font-size:.68em;
+  font-weight:500;
+  letter-spacing:0;
+  color:var(--muted);
+}
+.copy p{
+  margin:0;
+  font-size:16px;
+  line-height:1.82;
+  color:var(--body);
+}
+.copy .options{
+  list-style:none;
+  margin:20px 0 0;
+  padding:0;
+  border-top:1px solid var(--line);
+}
+.copy .options li{
+  padding:15px 0;
+  border-bottom:1px solid var(--line);
+  font-size:15.5px;
+  line-height:1.72;
+  color:var(--body);
+}
+.copy .options strong{
+  display:block;
+  margin-bottom:2px;
+  font-size:15px;
+  font-weight:700;
+  letter-spacing:-.01em;
+  color:var(--ink);
+}
+.copy .options span{display:block}
+.copy .ask{margin-top:20px}
+
+.shot{
+  margin:0;
+}
+.shot img{
+  display:block;
+  width:100%;
+  height:auto;
+  background:#EFECE6;
+}
+
+/* 스크롤하며 나타나는 방식 (JS가 있을 때만) */
+.js .reveal{
+  opacity:0;
+  transform:translateY(16px);
+  transition:opacity .85s cubic-bezier(.2,.7,.2,1), transform .85s cubic-bezier(.2,.7,.2,1);
+}
+.js .reveal.in{
+  opacity:1;
+  transform:none;
+}
+
+/* ── 설문 CTA ─────────────────────────────────────── */
+.cta{
+  margin-top:92px;
+  background:var(--wine);
+  color:var(--paper);
+  text-align:center;
+  padding:76px 24px calc(env(safe-area-inset-bottom) + 48px);
+}
+.cta-inner{
+  max-width:560px;
+  margin:0 auto;
+}
+.cta-line{
+  margin:0 0 10px;
+  font-size:15px;
+  letter-spacing:.01em;
+  color:rgba(250,248,245,.78);
+}
+.cta-title{
+  margin:0 0 34px;
+  font-size:clamp(24px, 6.6vw, 34px);
+  font-weight:700;
+  line-height:1.36;
+  letter-spacing:-.025em;
+  color:var(--paper);
+}
+.cta-btn{
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  gap:10px;
+  width:min(100%, 360px);
+  min-height:58px;
+  padding:17px 28px 17px 32px;
+  border-radius:999px;
+  background:var(--paper);
+  color:var(--wine);
+  font-size:17px;
+  font-weight:700;
+  letter-spacing:-.01em;
+  text-decoration:none;
+  -webkit-tap-highlight-color:transparent;
+  transition:transform .16s ease, box-shadow .2s ease, background .2s ease;
+  box-shadow:0 10px 30px rgba(42,8,16,.28);
+}
+.cta-btn svg{
+  flex:none;
+  transition:transform .2s ease;
+}
+.cta-btn:hover{background:#fff}
+.cta-btn:hover svg{transform:translateX(4px)}
+.cta-btn:active{transform:scale(.98)}
+.cta-btn:focus-visible{
+  outline:2px solid var(--paper);
+  outline-offset:4px;
+}
+.foot{
+  margin:52px 0 0;
+  font-size:11.5px;
+  letter-spacing:.1em;
+  line-height:1.9;
+  color:rgba(250,248,245,.62);
+}
+.foot strong{
+  font-weight:600;
+  letter-spacing:.28em;
+}
+
+/* ── 넓은 화면: 펼침면 화보 ────────────────────────── */
+@media (min-width: 900px){
+  .topbar-inner{padding:0 48px; height:60px}
+
+  .hero{padding:calc(env(safe-area-inset-top) + 120px) 48px calc(env(safe-area-inset-bottom) + 120px)}
+  .hero-rule{height:60px; margin:38px 0 34px}
+  .badges{gap:10px; max-width:none; margin-top:38px}
+  .badges li{font-size:13px; padding:9px 18px}
+  .hero-note{max-width:520px; margin-top:26px; padding:15px 22px; font-size:13.5px}
+
+  .detail{
+    max-width:var(--maxw);
+    margin:0 auto;
+    padding:96px 48px;
+    display:grid;
+    grid-template-columns:minmax(0,.86fr) minmax(0,1.08fr);
+    gap:clamp(48px, 6.5vw, 96px);
+    align-items:center;
+  }
+  .detail:nth-child(even){
+    grid-template-columns:minmax(0,1.08fr) minmax(0,.86fr);
+  }
+  .detail:nth-child(even) .shot{order:-1}
+  .copy{
+    max-width:440px;
+    width:100%;
+    margin:0;
+    padding:0;
+    justify-self:start;
+  }
+  .detail:nth-child(even) .copy{justify-self:start}
+  .copy h2{margin-bottom:18px}
+  .copy p{font-size:16.5px; line-height:1.85}
+  .meta{margin-bottom:22px}
+
+  .cta{
+    margin-top:0;
+    padding:120px 48px calc(env(safe-area-inset-bottom) + 72px);
+  }
+  .cta-btn{width:auto; min-width:340px}
+}
+
+@media (prefers-reduced-motion: reduce){
+  html{scroll-behavior:auto}
+  .cue-line::after{animation:none; display:none}
+  .js .reveal{opacity:1; transform:none; transition:none}
+  .cta-btn, .cta-btn svg{transition:none}
+}
+</style>
+</head>
+<body>
+
+<header class="topbar" id="topbar">
+  <div class="topbar-inner">
+    <span class="word">SUJAYA</span>
+    <span class="tag">2차 샘플 프리뷰</span>
+  </div>
+  <div class="progress" id="progress"></div>
+</header>
+
+<section class="hero" aria-label="표지">
+  <div class="hero-inner">
+    <h1 class="brand">SUJAYA</h1>
+    <div class="hero-rule" aria-hidden="true"></div>
+    <p class="hero-sub">엄마의 나다움을 지키는 데일리 기저귀 백팩 <span class="preview">(2차 샘플 프리뷰)</span></p>
+    <ul class="badges" aria-label="핵심 스펙">
+      <li>겉감 완전 방수 나일론</li>
+      <li>본체 약 700g대</li>
+      <li>70매+ 대용량 물티슈 포켓</li>
+      <li>버건디 안감</li>
+    </ul>
+    <p class="hero-note"><span class="label">안내</span> · 실제 2차 샘플 가방 사진을 토대로 AI로 배경과 실루엣을 깔끔하게 다듬어 미리 보여드리는 프리뷰 이미지예요 (실제 양산 시 미세 디테일은 의견 반영 후 최종 확정됩니다)</p>
+  </div>
+  <a class="cue" href="#d01" aria-label="첫 번째 컷으로 내려가기">
+    <span class="cue-line" aria-hidden="true"></span>
+    <span>15컷 미리보기</span>
+  </a>
+</section>
+
+<main>
+
+  <article class="detail" id="d01">
+    <div class="copy reveal">
+      <div class="meta"><span class="num">01</span><span class="rule" aria-hidden="true"></span></div>
+      <h2>기저귀 가방 티 나지 않는 데일리 백팩 핏</h2>
+      <p>아빠와 같이 메도 어색하지 않고, 아기가 커서도 오래 메고 싶어지는 모던한 실루엣이에요. 직장인 출근룩이든 편한 캐주얼룩이든, 엄마들이 어떤 옷을 입어도 자연스럽게 잘 어울리는 디자인으로 구현했어요. 본체는 약 700g대 경량 설계로 매일 드는 부담이 적어요.</p>
+    </div>
+    <figure class="shot reveal">
+      <img src="01_model_look.jpg" alt="블랙 데일리 백팩을 메고 뒤돌아본 여성 모델" width="1086" height="1448" decoding="async">
+    </figure>
+  </article>
+
+  <article class="detail" id="d02">
+    <div class="copy reveal">
+      <div class="meta"><span class="num">02</span><span class="rule" aria-hidden="true"></span></div>
+      <h2>수자야 시그니처 나일론 디자인</h2>
+      <p>가벼우면서 힘 있게 잡히는 나일론에 깔끔한 실버 메탈 로고와 사각 버클을 더했어요. 겉감은 물을 뿌려도 젖지 않고 물방울이 그대로 튕겨 나가는 완전 방수 나일론 소재를 썼어요. 비 오는 날 유모차를 밀거나 물·음료를 쏟아도 안심이고, 안감도 오염이 묻으면 물티슈로 쓱 닦아 세탁 스트레스 없이 관리할 수 있어요. 올블랙 나일론 가방이 자칫 밋밋하거나 투박해 보이지 않도록 양쪽 사이드 지퍼를 실버로 포인트를 주어 세련된 느낌을 살렸어요. 직장인 출근룩이든 편한 캐주얼룩이든 어떤 옷을 입어도 자연스럽게 잘 어울리는 디자인으로 구현했어요. 겉은 단정하지만 위아래가 나뉘는 실용 구조예요.</p>
+    </div>
+    <figure class="shot reveal">
+      <img src="02_front_design.jpg" alt="수자야 나일론 백팩 정면 전경" width="1536" height="2048" loading="lazy" decoding="async">
+    </figure>
+  </article>
+
+  <article class="detail" id="d03">
+    <div class="copy reveal">
+      <div class="meta"><span class="num">03</span><span class="rule" aria-hidden="true"></span></div>
+      <h2>덮개 위쪽 히든 지퍼 포켓</h2>
+      <p>가방 전체를 열지 않아도 카드지갑, 차키, 손소독제, 립밤처럼 자주 꺼내는 엄마 물건을 쏙 넣고 빼는 공간이에요. 지퍼를 열면 안쪽의 버건디 안감이 살짝 드러나요.</p>
+    </div>
+    <figure class="shot reveal">
+      <img src="03_flap_pocket.jpg" alt="덮개 위쪽 히든 지퍼 포켓을 연 모습" width="1536" height="2048" loading="lazy" decoding="async">
+    </figure>
+  </article>
+
+  <article class="detail" id="d04">
+    <div class="copy reveal">
+      <div class="meta"><span class="num">04</span><span class="rule" aria-hidden="true"></span></div>
+      <h2>자석 덮개 앞 주머니</h2>
+      <p>손이 자주 가는 손수건, 가제수건, 여분 마스크 등 아무거나 편하게 쓱 넣을 수 있는 넉넉한 앞 수납이에요. 자석 덮개로 되어 있어 아기를 안고 있을 때도 한 손으로 바로바로 열고 닫을 수 있는 설계예요.</p>
+    </div>
+    <figure class="shot reveal">
+      <img src="04_front_pocket.jpg" alt="자석 덮개 앞 주머니 클로즈업" width="1536" height="2048" loading="lazy" decoding="async">
+    </figure>
+  </article>
+
+  <article class="detail" id="d05">
+    <div class="copy reveal">
+      <div class="meta"><span class="num">05</span><span class="rule" aria-hidden="true"></span></div>
+      <h2>위아래 수납칸이 나뉜 분리 수납 구조</h2>
+      <p>가방 안쪽이 위칸과 아래칸으로 나뉘어 있어요. 위칸에는 메쉬 지퍼 포켓처럼 작고 자주 꺼내는 소지품을, 아래칸에는 젖병·보냉백·여벌옷처럼 부피 있는 큰 짐을 넣어 두면 서로 섞이지 않아요. 아기 용품과 엄마 물건이 뒤엉키지 않아 급할 때도 원하는 칸만 열어 바로 찾을 수 있어요.</p>
+    </div>
+    <figure class="shot reveal">
+      <img src="05_inside_split.jpg" alt="가방 내부 수납칸 6곳 라벨링 — ① 상단 메쉬 포켓, ② 내부 지퍼 포켓, ③ 좌측 사이드 포켓, ④ 우측 사이드 포켓, ⑤ 전면 오픈 포켓(좌), ⑥ 전면 오픈 포켓(우)" width="1427" height="1102" loading="lazy" decoding="async">
+    </figure>
+  </article>
+
+  <article class="detail" id="d06">
+    <div class="copy reveal">
+      <div class="meta"><span class="num">06</span><span class="rule" aria-hidden="true"></span></div>
+      <h2>어두워도 한눈에 보이는 버건디 안감 &amp; 윗칸 메쉬 수납</h2>
+      <p>검정 가방 속 짐이 안 보이는 답답함을 없앤 밝은 버건디 안감이에요. 오염이 묻어도 쓱 닦기 좋은 소재이고, 지퍼를 열기 전에도 내용물이 보이는 듀얼 지퍼 메쉬 포켓을 윗칸에 넣었어요.</p>
+    </div>
+    <figure class="shot reveal">
+      <img src="05_inside_burgundy.jpg" alt="버건디 안감과 윗칸 메쉬 수납 내부" width="1536" height="2048" loading="lazy" decoding="async">
+    </figure>
+  </article>
+
+  <article class="detail" id="d07">
+    <div class="copy reveal">
+      <div class="meta"><span class="num">07</span><span class="rule" aria-hidden="true"></span></div>
+      <h2>바닥에서 섞이지 않는 넉넉한 내부 분리 수납</h2>
+      <p>젖병, 보냉백, 여벌 옷, 기저귀 파우치까지 각자 자리에 세워서 정리할 수 있는 사방 포켓 구성이에요.</p>
+    </div>
+    <figure class="shot reveal">
+      <img src="06_inside_full.jpg" alt="내부 분리 수납이 보이는 가방 전체 안쪽" width="1536" height="2048" loading="lazy" decoding="async">
+    </figure>
+  </article>
+
+  <article class="detail" id="d08">
+    <div class="copy reveal">
+      <div class="meta"><span class="num">08</span><span class="rule" aria-hidden="true"></span></div>
+      <h2>사이드 전용 물티슈 포켓 <span class="aside">(외관)</span></h2>
+      <p>지퍼를 닫아두면 옆면 디자인에 깔끔하게 녹아드는 사이드 포켓이에요. 실버 지퍼가 올블랙 가방에 은은한 포인트를 주어 한층 세련돼 보여요.</p>
+    </div>
+    <figure class="shot reveal">
+      <img src="07_wipes_closed.jpg" alt="지퍼를 닫은 사이드 물티슈 포켓 외관" width="1536" height="2048" loading="lazy" decoding="async">
+    </figure>
+  </article>
+
+  <article class="detail" id="d09">
+    <div class="copy reveal">
+      <div class="meta"><span class="num">09</span><span class="rule" aria-hidden="true"></span></div>
+      <h2>70매 이상 대용량 물티슈도 통째로 들어가는 사이즈</h2>
+      <p>외출할 때 아기 물티슈를 작은 걸로 옮겨 담을 필요 없이, 집에서 쓰던 70매 이상 대용량 물티슈가 그대로 들어가요. 바쁜 순간에도 한 손으로 바로바로 열어서 뽑아 쓸 수 있게 만든 포켓이에요.</p>
+    </div>
+    <figure class="shot reveal">
+      <img src="08_wipes_open.jpg" alt="대용량 물티슈가 들어간 사이드 포켓" width="1536" height="2048" loading="lazy" decoding="async">
+    </figure>
+  </article>
+
+  <article class="detail" id="d10">
+    <div class="copy reveal">
+      <div class="meta"><span class="num">10</span><span class="rule" aria-hidden="true"></span></div>
+      <h2>반대쪽 사이드 지퍼 수납 &amp; 겉 텀블러 포켓</h2>
+      <p>지퍼 안쪽에는 작은 소지품을 넣는 수납이, 바깥쪽에는 밴딩 오픈 포켓이 있어요. 키링이나 장난감을 걸기 좋은 D링까지 빈틈없는 수납이에요. 이쪽도 사이드 지퍼를 실버로 포인트를 주어 양쪽 모두 세련된 느낌을 살렸어요.</p>
+    </div>
+    <figure class="shot reveal">
+      <img src="09_side_tumbler.jpg" alt="반대쪽 사이드 지퍼 수납과 겉 텀블러 포켓" width="1536" height="2048" loading="lazy" decoding="async">
+    </figure>
+  </article>
+
+  <article class="detail" id="d11">
+    <div class="copy reveal">
+      <div class="meta"><span class="num">11</span><span class="rule" aria-hidden="true"></span></div>
+      <h2>텀블러까지 흔들림 없이 쏙</h2>
+      <p>엄마 커피 텀블러나 아기 보온병을 안정감 있게 잡아주는 밴딩 포켓이에요.</p>
+    </div>
+    <figure class="shot reveal">
+      <img src="10_side_tumbler_in.jpg" alt="텀블러를 넣은 밴딩 오픈 포켓" width="1536" height="2048" loading="lazy" decoding="async">
+    </figure>
+  </article>
+
+  <article class="detail" id="d12">
+    <div class="copy reveal">
+      <div class="meta"><span class="num">12</span><span class="rule" aria-hidden="true"></span></div>
+      <h2>캐리어 결합 · 유모차 걸이 · 가슴 버클까지, 이동이 편한 등판 설계</h2>
+      <p>등판 전체에 에어메쉬 쿠션을 넣어 오래 메고 걸어도 등이 덜 답답하고 편안해요. 넓고 도톰한 에어메쉬 패딩 어깨끈이 짐을 많이 넣어도 무게를 분산시켜 어깨에 덜 파고들도록 설계했어요. 뒤쪽 가로 밴드에 캐리어 손잡이를 쏙 끼워서 여행이나 친정·시댁 갈 때도 편하게 이동할 수 있어요. 어깨끈에 달린 D링과 스트랩을 활용하면 유모차에 간편하게 걸어 쓸 수 있어요. 앞쪽 가슴 버클은 아기를 안거나 빠르게 걸을 때도 어깨끈이 흘러내리지 않도록 안정감 있게 고정해 줘요.</p>
+    </div>
+    <figure class="shot reveal">
+      <img src="12_backpanel.png" alt="에어메쉬 등판 쿠션과 캐리어 결합 밴드, 어깨끈 D링과 가슴 버클이 보이는 백팩 뒷면" width="1536" height="2048" loading="lazy" decoding="async">
+    </figure>
+  </article>
+
+  <article class="detail" id="d13">
+    <div class="copy reveal">
+      <div class="meta"><span class="num">13</span><span class="rule" aria-hidden="true"></span></div>
+      <h2>추가 컬러 프리뷰 · 소프트 매트 라이트 그레이</h2>
+      <p>블랙과 함께 추가 출시를 고민 중인 라이트 그레이 컬러예요. 밝은 컬러로 흔히 나오는 아이보리는 자칫 유아틱하거나 촌스러워 보일 수 있다고 느꼈어요. 그래서 어떤 옷에도 시크하고 세련되게 어울리는 라이트 컬러로 '소프트 매트 라이트 그레이'를 진행해 보려는데, 이 컬러는 어떠신가요? 반짝이지 않는 매트한 나일론 질감에, 끈까지 톤온톤 연그레이로 맞춰 한층 부드러운 무드를 살렸어요. 안쪽은 블랙과 똑같이 어두운 곳에서도 짐이 잘 보이는 버건디 안감이 들어갈 예정이에요.</p>
+    </div>
+    <figure class="shot reveal">
+      <img src="13_light_gray_front.png" alt="톤온톤 연그레이 끈과 실버 버클이 달린 라이트 그레이 백팩 정면" width="1536" height="2048" loading="lazy" decoding="async">
+    </figure>
+  </article>
+
+  <article class="detail" id="d14">
+    <div class="copy reveal">
+      <div class="meta"><span class="num">14</span><span class="rule" aria-hidden="true"></span></div>
+      <h2>가볍고 산뜻한 라이트 그레이 데일리 무드</h2>
+      <p>출근룩이든 편한 캐주얼룩이든 어디에나 자연스럽게 녹아들어요. 야외로 나가는 날에도 밝고 산뜻한 느낌으로 가볍게 메기 좋은 컬러예요.</p>
+    </div>
+    <figure class="shot reveal">
+      <img src="14_light_gray_model.jpg" alt="라이트 그레이 백팩을 메고 야외에서 뒤돌아본 여성 모델" width="1086" height="1448" loading="lazy" decoding="async">
+    </figure>
+  </article>
+
+  <article class="detail" id="d15">
+    <div class="copy reveal">
+      <div class="meta"><span class="num">15</span><span class="rule" aria-hidden="true"></span></div>
+      <h2>함께 고민 중인 보냉백 옵션 · 큰 이너백 vs 이유식 미니 파우치</h2>
+      <p>가방 안감과 통일된 버건디 컬러의 생활 방수 나일론 + 열차단·보온보냉 안감 + 양방향 지퍼로 준비 중인 보냉백 비교예요.</p>
+      <ul class="options">
+        <li><strong>메인 보냉 이너백 (28 × 15 × 17 cm)</strong><span>가방 아랫칸을 꽉 채워 단독 보냉백으로도 넉넉히 쓸 수 있는 사이즈</span></li>
+        <li><strong>이유식 보냉 파우치 (12 × 12 × 16 cm)</strong><span>아랫칸 절반 정도에 쏙 들어가서 옆에 기저귀나 여벌옷을 같이 수납하기 좋은 콤팩트 사이즈</span></li>
+      </ul>
+      <p class="ask">어느 쪽이 외출할 때 더 실용적일지 설문에서 꼭 알려주세요!</p>
+    </div>
+    <figure class="shot reveal">
+      <img src="15_cooler_bag.jpg" alt="버건디 컬러 메인 보냉 이너백(28×15×17cm)과 이유식 보냉 파우치(12×12×16cm)를 나란히 놓고 크기와 안감을 비교한 컷" width="1536" height="1024" loading="lazy" decoding="async">
+    </figure>
+  </article>
+
+</main>
+
+<section class="cta" aria-label="설문 안내">
+  <div class="cta-inner">
+    <p class="cta-line">사진과 설명을 다 보셨나요?</p>
+    <h2 class="cta-title">이제 솔직한 의견을 들려주세요</h2>
+    <a class="cta-btn" href="https://docs.google.com/forms/d/e/1FAIpQLSdQeOJdKXsdAmiC-zKXmkFfBwo5dIzgjpH97XgooLkKcVQDqA/viewform" target="_blank" rel="noopener">
+      설문 작성하러 가기
+      <svg width="18" height="18" viewBox="0 0 18 18" fill="none" aria-hidden="true"><path d="M3.5 9h11M10 4.5 14.5 9 10 13.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </a>
+    <p class="foot"><strong>SUJAYA</strong><br>엄마의 나다움을 지키는 데일리 기저귀 백팩 · 2차 샘플 프리뷰</p>
+  </div>
+</section>
+
+<script>
+(function(){
+  var topbar = document.getElementById('topbar');
+  var bar = document.getElementById('progress');
+
+  function onScroll(){
+    var doc = document.documentElement;
+    var max = doc.scrollHeight - window.innerHeight;
+    var y = window.pageYOffset || doc.scrollTop || 0;
+    bar.style.width = (max > 0 ? Math.min(100, (y / max) * 100) : 0) + '%';
+    if (y > 8) topbar.classList.add('scrolled'); else topbar.classList.remove('scrolled');
+  }
+  window.addEventListener('scroll', onScroll, {passive:true});
+  window.addEventListener('resize', onScroll);
+  onScroll();
+
+  var items = document.querySelectorAll('.reveal');
+  if ('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      for (var i = 0; i < entries.length; i++){
+        if (entries[i].isIntersecting){
+          entries[i].target.classList.add('in');
+          io.unobserve(entries[i].target);
+        }
+      }
+    }, {rootMargin:'0px 0px -7% 0px', threshold:0.06});
+    for (var j = 0; j < items.length; j++) io.observe(items[j]);
+  } else {
+    for (var k = 0; k < items.length; k++) items[k].classList.add('in');
+  }
+})();
+</script>
+</body>
+</html>
